@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess Number Game</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/brython@3/brython.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/brython@3/brython_stdlib.js"></script>
+</head>
+
+<body onload="brython()">
+
+    <div class="container">
+        <h1>Guess The Number</h1>
+        <p>Guess a number between 1 and 100</p>
+
+        <input type="number" id="guess" placeholder="Enter your guess">
+
+        <button id="btn">Guess</button>
+
+        <p id="message"></p>
+        <p id="attempts">Attempts: 0</p>
+    </div>
+
+    <script type="text/python" src="game.py"></script>
+
+</body>
+</html>
