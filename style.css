@@ -1,53 +1,55 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    font-family:Arial, sans-serif;
-    background: linear-gradient(135deg, lab(29.35% -29.8 11.76 / 0.979), #764ba2);
-    height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, rgba(236, 240, 236, 0.979), #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.container{
-    background:transparent;
-    padding:30px;
-    width:350px;
-    border-radius:10px;
-    box-shadow: 0 10px 300px #1c033aa5;
-    text-align:center;
+.container {
+    color: white;
+    background: hsla(0, 0%, 0%, 0.831);
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 100px 100px 300px oklab(0% 0 0);
+    text-align: center;
 }
 
-h1{
-    margin-bottom:10px;
+h1 {
+    margin-bottom: 10px;
 }
 
-p{
-    margin:10px 0;
+p {
+    margin: 10px 0;
 }
 
-input{
-    width:100%;
-    padding:10px;
-    margin:15px 0;
-    font-size:16px;
-        background: linear-gradient(135deg, hsl(229, 35%, 24%), #764ba2);
-
-}
-
-button{
-    padding:10px 20px;
-    cursor:pointer;
-    font-size:16px;
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+    font-size: 16px;
     background: linear-gradient(135deg, hsl(229, 35%, 24%), #764ba2);
 
 }
 
-#message{
-    font-weight:bold;
-    margin-top:15px;
+button {
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    background: linear-gradient(135deg, hsl(0, 0%, 0%), #764ba2);
+
+}
+
+#message {
+    font-weight: bold;
+    margin-top: 15px;
 }
